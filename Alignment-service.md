@@ -20,5 +20,5 @@ Note that the result will be equivalent to the result from `samtools view -T ref
 This uses the -H option to view the header.
 * localhost:5000/alignments?reference=ref_file&file=example.cram&region=chr1:1000-2000&options=-b%20-q%2010  
 This uses multiple options. When encoded, spaces become '%20' so these options would read '-b -q 10'.
-* localhost:localhost:5000/alignments?file=example.bam&region=chr1:1000-2000   
+* localhost:5000/alignments?file=example.bam&region=chr1:1000-2000   
 You could also view a .bam file and omit the reference.
