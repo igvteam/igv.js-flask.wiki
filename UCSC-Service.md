@@ -2,7 +2,9 @@
 
 Use the UCSC Service to make queries to the UCSC MySQL database.
 
-To use the alignment service, you must enable it by setting `ENABLE_UCSC_SERVICE = True` in _config.py. You must also install MySQL-python using `pip install MySQL-python`. If installation fails due to a 'mysql_config not found error', try adding the mysql bin folder to your $PATH. On mac/linux, this would be `export PATH=${PATH}:/usr/local/mysql/bin/`.
+To use the UCSC service, you must enable it by setting `ENABLE_UCSC_SERVICE = True` in _config.py. You must also install MySQL-python using 
+
+`pip install mysql-connector==2.1.4`. 
 
 Go to /ucsc and specify the required parameters in order to make a query. The required parameters are:
 * db: the database to query
