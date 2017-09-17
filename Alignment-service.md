@@ -1,6 +1,8 @@
 # Alignment Service
 
-Use the alignment service to perform a samtools view on an alignment file.
+_**Note: This is a work in progress.**_
+
+Use the alignment service to query a CRAM, BAM, or SAM file.
 
 To use the alignment service, you must enable it by setting `ENABLE_ALIGNMENT_SERVICE = True` in _config.py. You must also install pysam using `pip install pysam`.
 
