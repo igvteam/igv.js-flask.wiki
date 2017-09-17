@@ -1,4 +1,5 @@
 # UCSC Service
+_**NOTE: This is a work in progress, not complete.**_
 
 Use the UCSC Service to make queries to the UCSC MySQL database.
 
