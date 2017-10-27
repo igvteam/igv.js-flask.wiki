@@ -10,9 +10,11 @@ To use the UCSC service, you must enable it by setting `ENABLE_UCSC_SERVICE = Tr
 Go to /ucsc and specify the required parameters in order to make a query. The required parameters are:
 * db: the database to query
 * table: the table to query
-* genomic_range: the genomic range used for the query; for smaller tables this may be just a chromosome (eg. chr1) but for a larger table, a region must also be specified (eg. chr1:1000-2000)
+* chr: the chromosome
+* start: genomic start position
+* end: genomic end position
 
 Examples:
-Assuming the server is being run on localhost:5000:  
-* localhost:5000/ucsc?db=hg19&table=knownGene&genomic_range=chr21
-* localhost:5000/ucsc?db=hg19&table=snp141&genomic_range=chr1:100000-101000
+Assuming the server is being run on localhost:5000 
+* http://localhost:5000/ucsc?db=hg19&table=knownGene&chr=chr8&start=128739950&end=128762045
+* http://localhost:5000/ucsc?db=hg19&table=snp141&chr=chr8&start=128739950&end=12876204
